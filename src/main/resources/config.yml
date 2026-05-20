@@ -1,0 +1,17 @@
+# LootDrop Configuration
+
+lootdrop:
+  # Beacon beam + firework duration before chest spawns (in seconds)
+  announce-delay: 10
+  # How long the chest lasts before disappearing (in seconds)
+  chest-lifetime: 120
+  # Broadcast message when a loot drop starts
+  broadcast-message: "&c&l⚔ LOOT DROP &r&7— A loot crate has fallen at &e{location}&7!"
+  # Chance (0.0 - 1.0) for the Infernal Scythe to appear in a loot drop chest
+  scythe-chance: 0.15
+
+scythe:
+  # Seconds of fire applied on hit
+  fire-seconds: 5
+  # Custom name of the scythe (supports & color codes)
+  name: "&4&l⚔ Infernal Scythe"

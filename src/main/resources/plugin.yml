@@ -1,0 +1,21 @@
+name: LootDrop
+version: '${project.version}'
+main: com.lootdrop.plugin.LootDropPlugin
+api-version: '26.1'
+description: Custom loot drop events with special items including the Infernal Scythe.
+authors: [ YourName ]
+
+commands:
+  lootdrop:
+    description: Trigger a loot drop at your location or a specified player.
+    usage: /lootdrop [player]
+    permission: lootdrop.admin
+  givescythe:
+    description: Give the Infernal Scythe to yourself or another player.
+    usage: /givescythe [player]
+    permission: lootdrop.admin
+
+permissions:
+  lootdrop.admin:
+    description: Access to all LootDrop admin commands.
+    default: op
